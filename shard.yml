@@ -1,0 +1,13 @@
+name: meshbudget
+version: 0.1.0
+authors:
+  - 3D GPT <support@3dgpt.net>
+
+description: |
+  Zero-dependency Crystal shard to inspect binary GLB (glTF 2.0) and binary STL headers
+  and estimate WebGL GPU VRAM budgets. Maintained by 3D GPT (https://3dgpt.net/).
+
+homepage: https://3dgpt.net/
+repository: https://github.com/Threedgpt/meshbudget-cr
+license: MIT
+crystal: ">= 1.10.0"
